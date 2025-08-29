@@ -6,6 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
+svelte-roll-dice-delegated = "DE6DYRjxkWc6KASoxkxZN4E1wTKPSo48XrLTtsh58pc8"
 svelte_roll_dice = "2y8c8mqECt18yEErTRJvr2ieGAqd7NRzzDd4ue2TjGbE"
 
 [registry]
